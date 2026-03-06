@@ -1,0 +1,9 @@
+# Graphiques générés
+*.png
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+
+# Fichiers de suivi internes
+suivi.md
